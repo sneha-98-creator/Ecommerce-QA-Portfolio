@@ -1,0 +1,13 @@
+{
+  "name": "shopeasy-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript E2E automation suite for Ecommerce QA Portfolio",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
