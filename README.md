@@ -2,24 +2,24 @@
 
 ![QA](https://img.shields.io/badge/QA-Portfolio-blue)
 ![Manual Testing](https://img.shields.io/badge/Manual-Testing-success)
-![Automation](https://img.shields.io/badge/Automation-Selenium-orange)
-![API](https://img.shields.io/badge/API-Postman-red)
-![Status](https://img.shields.io/badge/Project-In%20Progress-brightgreen)
+![Playwright](https://img.shields.io/badge/E2E-Playwright%20%2B%20TS-2EAD33)
+![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF)
+![Playwright E2E Tests](https://github.com/sneha-98-creator/Ecommerce-QA-Portfolio/actions/workflows/playwright.yml/badge.svg)
 
 ## 📌 Project Overview
 
-**ShopEasy** is a fictional enterprise-level E-Commerce application developed to demonstrate end-to-end Software Testing activities followed in Agile software development.
+**ShopEasy** is a fictional enterprise-level E-Commerce QA portfolio combining structured Agile test artifacts (requirements, test plans, RTM, defect reports) with a live **Playwright (TypeScript)** browser automation suite running in **GitHub Actions**.
 
-This repository showcases complete QA documentation including requirement analysis, test planning, test case design, execution, defect reporting, traceability, and test summary reporting.
+> **Note on test target:** Manual QA artifacts are modeled around the ShopEasy domain, while the automated Playwright E2E suite executes against [SauceDemo](https://www.saucedemo.com) as a public reference e-commerce app.
 
 ---
 
 ## 🎯 Project Objectives
 
-- Validate all business-critical workflows.
-- Ensure application quality before production deployment.
-- Identify and report defects effectively.
-- Demonstrate professional QA documentation practices.
+- Validate business-critical workflows across UI and end-to-end journeys.
+- Maintain clear traceability from requirements and test cases to automated checks.
+- Catch regressions early via automated Chromium runs and CI artifacts.
+- Report defects with reproducible steps, evidence, and severity context.
 
 ---
 
@@ -47,22 +47,22 @@ This repository showcases complete QA documentation including requirement analys
 - Sanity Testing
 - Regression Testing
 - UI Testing
-- API Testing
-- Cross Browser Testing
+- Cross Browser Testing (Chromium via CI)
 - End-to-End Testing
+- API Testing *(planned)*
 
 ---
 
-## 🛠 Tools Used
+## 🛠 Tools & Stack
 
-- Selenium WebDriver
-- Java
-- Postman
-- Jira
-- TestRail
-- Maven
-- Jenkins
-- GitHub
+**Implemented in this repo**
+- Playwright (`@playwright/test`) & TypeScript (Page Object Model)
+- GitHub Actions (automated CI + HTML report artifacts)
+- GitHub & Markdown/Spreadsheet QA artifacts
+
+**Planned / Background**
+- Postman / API contract suite *(planned)*
+- Jira, TestRail, Selenium WebDriver, Java, Maven, Jenkins *(prior QA experience / planned)*
 
 ---
 
@@ -87,59 +87,28 @@ This repository showcases complete QA documentation including requirement analys
 
 ```text
 Ecommerce-QA-Portfolio
-│
-├── README.md
-├── docs
-├── test-scenarios
-├── test-cases
-├── bug-reports
-├── rtm
-├── api-testing
-├── reports
-├── images
-└── assets
-```
-
----
-
-## 💼 Skills Demonstrated
-
-- Requirement Analysis
-- Test Planning
-- Test Strategy
-- Test Scenario Design
-- Test Case Design
-- Functional Testing
-- Regression Testing
-- Smoke Testing
-- Sanity Testing
-- API Testing
-- Bug Reporting
-- Requirement Traceability Matrix (RTM)
-- Agile Scrum
-- Selenium
-- Java
-- Jira
-- Postman
-- GitHub
-
----
-
-## 📂 Repository Contents
-
-- 📄 Project Overview
-- 📄 Business Requirement Specification
-- 📄 Functional Requirement Specification
-- 📄 Test Plan
-- 📄 Test Strategy
-- 📊 Test Scenarios
-- 📊 Test Cases
-- 🐞 Bug Reports
-- 📊 RTM
-- 📈 Test Summary Report
-
----
-
-## 👩‍💻 Author
-
-**Sneha Rajbansi**
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+├── automation/
+│   ├── package.json
+│   ├── playwright.config.ts
+│   ├── pages/
+│   │   ├── LoginPage.ts
+│   │   ├── InventoryPage.ts
+│   │   └── CartPage.ts
+│   ├── test-data/
+│   │   └── users.json
+│   └── tests/
+│       ├── login.spec.ts
+│       └── checkout-flow.spec.ts
+├── bug-reports/
+├── docs/
+├── images/
+├── reports/
+├── rtm/
+├── test-cases/
+├── test-scenarios/
+├── CHANGELOG.md
+├── LICENSE
+└── README.md
