@@ -112,3 +112,7 @@ Ecommerce-QA-Portfolio
 ├── CHANGELOG.md
 ├── LICENSE
 └── README.md
+```
+
+👩‍💻 Author
+Sneha Rajbansi
