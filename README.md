@@ -47,7 +47,7 @@
 - Sanity Testing
 - Regression Testing
 - UI Testing
-- Cross Browser Testing (Chromium via CI)
+- Single-Browser CI Testing (Chromium)
 - End-to-End Testing
 - API Testing *(planned)*
 
@@ -113,6 +113,39 @@ Ecommerce-QA-Portfolio
 ├── LICENSE
 └── README.md
 ```
+---
 
-👩‍💻 Author
-Sneha Rajbansi
+## ▶️ Running & Inspecting CI Tests
+
+Tests run automatically on pushes and pull requests to `main` via `.github/workflows/playwright.yml`:
+
+1. Open the **Actions** tab and select the latest **Playwright E2E Tests** run.
+2. Review step logs for login (`@smoke`, locked-out user) and checkout E2E specs.
+3. Download the **`playwright-report`** artifact to inspect the HTML report, screenshots, and failure traces.
+
+---
+
+## 💼 Skills Demonstrated
+
+- Requirement Analysis & RTM
+- Test Planning, Strategy & Test Case Design
+- Functional, Smoke, Sanity & Regression Testing
+- Defect Triage & Summary Reporting
+- Playwright E2E Automation (POM, data-driven specs)
+- GitHub Actions CI/CD & Artifact Debugging
+
+---
+
+## 📂 Repository Contents
+
+- 📄 Project Overview, BRS, FRS, Test Plan & Test Strategy (`docs/`)
+- 📊 Test Scenarios (`test-scenarios/`) & Test Cases (`test-cases/`)
+- 🐞 Bug Reports (`bug-reports/`) & RTM (`rtm/`)
+- 📈 Defect / Test Summary Reports (`reports/`)
+- 🤖 Playwright E2E Suite (`automation/`)
+
+---
+
+## 👩‍💻 Author
+
+**Sneha Rajbansi**
